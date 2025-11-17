@@ -1,71 +1,70 @@
 📊 Sistema de Controle Financeiro — PySimpleGUI + SQLite
 
-Este projeto foi desenvolvido como parte das atividades da disciplina Introdução à Programação em Python, com foco em aplicar conceitos fundamentais de lógica de programação, manipulação de banco de dados e criação de interfaces gráficas.
+Um projeto desenvolvido durante as aulas da disciplina Introdução à Programação em Python, com o objetivo de aplicar lógica de programação, banco de dados SQLite e criação de interfaces gráficas utilizando PySimpleGUI.
 
-🧑‍💻 Equipe de Desenvolvimento
-
-João Victor
-
-Gabriel
-
+👨‍💻 Equipe de Desenvolvimento
+Nome	Função
+João Victor	Desenvolvimento
+Gabriel	Desenvolvimento
 📘 Sobre o Projeto
 
-Este sistema foi criado durante as aulas da disciplina Introdução à Programação em Python, como uma atividade prática para consolidar os conhecimentos apresentados ao longo do curso.
+Este sistema foi construído durante as aulas da disciplina Introdução à Programação em Python, como uma atividade prática para consolidar os principais conteúdos vistos em sala.
 
-O objetivo principal foi construir uma aplicação funcional que integrasse:
+O projeto integra conceitos como:
 
-Estruturas de decisão
+🧠 Estruturas condicionais e funções
 
-Funções
+🗃️ Manipulação de banco de dados com SQLite
 
-Manipulação de banco de dados com SQLite
+🖥️ Criação de interfaces gráficas com PySimpleGUI
 
-Desenvolvimento de interface gráfica com PySimpleGUI
+📂 Organização de código e modularização
 
-O projeto permite realizar um controle financeiro simples, registrando receitas e despesas, exibindo listagens e calculando totais de forma prática.
+O objetivo da aplicação é permitir que o usuário faça um controle financeiro simples, registrando receitas e despesas, listando informações cadastradas e calculando totais automaticamente.
 
-Todo o código foi produzido pelos próprios alunos, aplicando os aprendizados adquiridos nas aulas e evoluindo o projeto de forma incremental.
+Todo o sistema foi desenvolvido pelos alunos, evoluindo progressivamente ao longo das aulas.
 
 🧮 Funcionalidades
 
 ✔ Cadastrar receitas
 ✔ Cadastrar despesas
 ✔ Listar movimentações
-✔ Excluir entradas do banco de dados
-✔ Calcular totais de receitas e despesas
-✔ Banco de dados local (SQLite) automático
-✔ Interface simples e funcional criada com PySimpleGUI
+✔ Excluir registros
+✔ Calcular totais por categoria
+✔ Banco de dados automático (SQLite)
+✔ Interface amigável feita com PySimpleGUI
 
 🗂️ Estrutura do Banco de Dados
 
-O sistema utiliza um banco SQLite chamado movimentacoes.db contendo a tabela:
+O banco SQLite (movimentacoes.db) contém apenas uma tabela:
 
+Tabela: movimentacoes
 Campo	Tipo	Descrição
 id	INTEGER	Identificador único
-nome	TEXT	Nome da receita ou despesa
+nome	TEXT	Nome da movimentação
 valor	REAL	Valor monetário
 data	TEXT	Data informada pelo usuário
-tipo	TEXT	receita ou despesa
+tipo	TEXT	"receita" ou "despesa"
 🖥️ Como Executar o Projeto
-1️⃣ Instale as dependências:
+1️⃣ Instale as dependências
 pip install PySimpleGUI
 
-2️⃣ Execute o arquivo principal:
+2️⃣ Execute o programa
 python nome_do_arquivo.py
 
 
-O banco de dados será criado automaticamente ao iniciar o programa.
+O banco de dados será criado automaticamente na primeira execução.
 
 💼 Tecnologias Utilizadas
 
-Python 3
+🐍 Python 3
 
-PySimpleGUI
+🖼️ PySimpleGUI
 
-SQLite
+🗄️ SQLite
 
-Estruturas e fundamentos de lógica de programação
+📚 Lógica de Programação
 
 📜 Licença
 
-Este é um projeto educacional desenvolvido para fins de aprendizagem durante a disciplina de Introdução à Programação em Python.
+Este é um projeto educacional, desenvolvido exclusivamente para fins de aprendizagem dentro da disciplina Introdução à Programação em Python.
